@@ -4,7 +4,7 @@ Read-only chain indexer and query API for Disburse Protocol — a decentralized 
 
 ## Architecture
 
-Full system design — including the event → index mapping and complete API surface this repo implements — is documented in [contracts/ARCHITECTURE.md](https://github.com/disburse-protocol/contracts/blob/main/ARCHITECTURE.md).
+Full system design — including the event → index mapping and complete API surface this repo implements — is documented in [contracts/ARCHITECTURE.md](https://github.com/Disburse-Protocol/DP-Contracts/blob/main/ARCHITECTURE.md).
 
 ## Tech Stack
 
@@ -30,6 +30,17 @@ npm run dev
 
 The API starts on `http://localhost:4000`. Check `GET /health` to confirm it's up.
 
+### Testnet Contract Addresses
+
+Source of truth: [contracts README](https://github.com/Disburse-Protocol/DP-Contracts#testnet-addresses).
+
+| Contract | Address |
+|---|---|
+| Org Registry | `CDQR5XCOVELSUKLEWSV2EKTS2P2DPBV5BVCKWEWAS2DZBFZJRGCBAF72` |
+| Payroll | `CD7Q6EOD7XOW2N7ASF3PZJ5QUKKSSGWBKQPUQUD6GLMAQRDXIO2WR54S` |
+| Vesting | `CDQWGKBSUVL2TORZMLDVWBDNI4QP366PFCG5LGYGZHCUEMJAADGPK72Y` |
+| Test USDC token | `CDLGHX4OJH65EA7CEMBDJCR5L5WCF2O65YMJYCDP2VQPGSXQVCIHMMLQ` |
+
 ## Testing
 
 ```bash
@@ -42,8 +53,8 @@ Deployed to Railway / Render / a VPS. Set the same environment variables as `.en
 
 ## Related Repos
 
-- [contracts](https://github.com/disburse-protocol/contracts) — Soroban smart contracts (source of truth)
-- [frontend](https://github.com/disburse-protocol/frontend) — employer dashboard and employee portal
+- [contracts](https://github.com/Disburse-Protocol/DP-Contracts) — Soroban smart contracts (source of truth)
+- [frontend](https://github.com/Disburse-Protocol/DP-Frontend) — employer dashboard and employee portal
 
 ## Contributing
 
